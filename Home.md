@@ -4,4 +4,4 @@
 
 `[baz](Some-Page#baz)`: [baz](Some-Page#baz).
 
-`[baz](Some-Page.md#baz)`: [baz](Some-Page.md#baz).
+`[baz](Some-page.md#baz)`: [baz](Some-page.md#baz).
